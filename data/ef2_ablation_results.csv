@@ -1,0 +1,6 @@
+level,feature_set,mean_bits_remaining,bits_per_token,pct_uncertainty_eliminated,effective_branching,rouge_2,rouge_3,rouge_l,line_boundary_acc_pct
+L0,Unordered token counts only,432.45,4.5243,0.00,23.30,0.0641,0.0039,0.2585,1.89
+L1,+ POS tags (tokenPosCount),379.21,3.9621,12.42,15.77,0.1814,0.0239,0.2671,1.99
+L2,+ Zone splits (header/body/footer),360.85,3.7710,16.67,13.81,0.1921,0.0278,0.2868,12.04
+L3,+ lineCount / emptyLineCount / sentenceCount,324.14,3.3823,25.21,10.54,0.1784,0.0175,0.2925,26.91
+L4,+ beginCharCount / endCharCount / capAlphaSeq,293.19,3.0611,32.35,8.49,0.2221,0.0388,0.3146,57.74
